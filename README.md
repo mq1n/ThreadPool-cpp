@@ -74,15 +74,6 @@ bool WaitForCompletion(uint32_t timeoutMs = 0)
 void Shutdown(bool graceful = true)
 ```
 
-## Examples
-
-Run the examples:
-```bash
-./build/bin/examples/Debug/basic_example.exe
-./build/bin/examples/Debug/priority_example.exe
-./build/bin/examples/Debug/batch_processing.exe
-```
-
 ## License
 
 MIT License - see [LICENSE](LICENSE) file for details.
